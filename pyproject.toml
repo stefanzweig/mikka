@@ -1,0 +1,16 @@
+[project]
+name = "mikka"
+version = "0.1.0"
+description = "A minimal coding agent inspired by aider"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+]
+
+[project.scripts]
+mikka = "mikka.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
